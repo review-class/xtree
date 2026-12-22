@@ -1,4 +1,5 @@
 # xtree
+```
 /*
  * EJERCICIO:
  * ¡Ha comenzado diciembre! Es hora de montar nuestro
@@ -30,3 +31,4 @@
  * cada una de las acciones (o por el contrario, cuando no
  * se pueda realizar alguna).
  */
+```
